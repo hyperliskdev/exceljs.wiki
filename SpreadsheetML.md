@@ -11,20 +11,24 @@ We can slowly create what the full Excel.Workbook object model should look like.
 Excel.File
 ```
 {
-    # Likely include the values from core 
-    coreProps: {
-        title: "",
-        subject: "",
-        creator: "",
-        keywords: "",
-        description: "",
-        lastModifiedBy: "",
-        category: "",
-        contentStatus: ""
-    },
-    appProps: {
-        application: "",
-        security
-    },
+    # Each of these objects are described in other wiki pages.
+    coreProps: {},
+    appProps: {},
+    workbook: {},
+    worksheets: {},
+    sharedStrings: {},
+    tables: {},
+    calcChain: {},
+    comments: {},
+    styles: {},
+    metadata: {},
+    pivotTables: {},
+    sharedWorkbookData: {},
+    queryData: {},
+    externalDataConnections: {},
+    suppWorkbookData: {},
+    volDeps: {},
+    customXml: {}
+    
 }
 ```
