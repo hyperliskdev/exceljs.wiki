@@ -4,31 +4,4 @@ First of all, Excel files (.xlsx) are effectivly just a zip archive that contain
 
 Here is a summary of the general structure of an excel file. ![PartSummaryConnected](https://github.com/hyperliskdev/exceljs/assets/32578619/acaebe9d-a6f4-49d2-b63f-e49d9afc6968)
 
-We can slowly create what the full Excel.Workbook object model should look like. 
-
-
-***
-Excel.File
-```
-{
-    # Each of these objects are described in other wiki pages.
-    coreProps: {},
-    appProps: {},
-    workbook: {},
-    worksheets: {},
-    sharedStrings: {},
-    tables: {},
-    calcChain: {},
-    comments: {},
-    styles: {},
-    metadata: {},
-    pivotTables: {},
-    sharedWorkbookData: {},
-    queryData: {},
-    externalDataConnections: {},
-    suppWorkbookData: {},
-    volDeps: {},
-    customXml: {}
-    
-}
-```
+We can slowly create what the full Excel.Workbook object model should look like.
