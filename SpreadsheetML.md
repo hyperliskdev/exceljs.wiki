@@ -8,3 +8,7 @@ Here is a summary of the general structure of an excel file.
 Here is another screenshot from ECMA-376 abuo the minimum file structure for an XLSX file with three worksheets.
 ![Basic Zip Structure](https://github.com/hyperliskdev/exceljs/assets/32578619/68021c6a-433b-40e6-b7e9-b9b0139028e6)
 
+There are some extra folders and files that may exist inside any document that falls under the OOXML file structure (.pptx and .docx).
+
+- `/xl/media/` --> Contains image files (.jpeg, .gif, .png and .pict). 
+- `/customXml`
